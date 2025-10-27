@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ONKARBH/TextUtil-React/static/css/main.dc4d6ff2.css",
+    "main.js": "/ONKARBH/TextUtil-React/static/js/main.256fd1c0.js",
+    "static/js/453.b870f320.chunk.js": "/ONKARBH/TextUtil-React/static/js/453.b870f320.chunk.js",
+    "index.html": "/ONKARBH/TextUtil-React/index.html",
+    "main.dc4d6ff2.css.map": "/ONKARBH/TextUtil-React/static/css/main.dc4d6ff2.css.map",
+    "main.256fd1c0.js.map": "/ONKARBH/TextUtil-React/static/js/main.256fd1c0.js.map",
+    "453.b870f320.chunk.js.map": "/ONKARBH/TextUtil-React/static/js/453.b870f320.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.256fd1c0.js"
+  ]
+}
